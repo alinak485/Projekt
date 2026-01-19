@@ -1,0 +1,4 @@
+function continue_dialogue(){
+
+
+}

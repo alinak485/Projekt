@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"script_teleport_to_room",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"script_teleport_to_room",
+  "parent":{
+    "name":"FC_DialogueSystem",
+    "path":"folders/Scripts/FC_DialogueSystem.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

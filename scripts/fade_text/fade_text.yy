@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"fade_text",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"fade_text",
+  "parent":{
+    "name":"scripts_questions_for_the_player",
+    "path":"folders/Scripts/scripts_questions_for_the_player.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
