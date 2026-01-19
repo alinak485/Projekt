@@ -1,0 +1,1 @@
+create_dialogue("Well, we've failed.", -1);

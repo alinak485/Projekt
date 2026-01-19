@@ -1,0 +1,1 @@
+obj_notes_zoom_in2.visible = false;
